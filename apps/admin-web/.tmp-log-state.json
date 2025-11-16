@@ -1,0 +1,16 @@
+{
+  "logs": [
+    {
+      "id": "1763324560799eviyolhxq3g",
+      "timestamp": "2025-11-16T20:22:40.466Z",
+      "level": "info",
+      "message": "Logs limpos pelo administrador",
+      "context": {
+        "clearedLogs": 21,
+        "timestamp": "2025-11-16T20:22:40.466Z"
+      },
+      "ip": "::1"
+    }
+  ],
+  "hasBeenCleared": false
+}
